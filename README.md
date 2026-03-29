@@ -1,8 +1,8 @@
 # Open Source Audit Project – Python
 
 ## Student Details
-Name: ["Kandregula Pavan sai"]  
-Registration Number: [24MIM10080]  
+Name: ["Ayesha"]  
+Registration Number: [24BCE11007]  
 Course: Open Source Software  
 
 ## Chosen Software
